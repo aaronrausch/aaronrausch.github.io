@@ -35,7 +35,7 @@
     {
       "title": "Come to Light",
       "kind": "Game",
-      "description": "Guess something: each extra clue results in less points!",
+      "description": "Guess something secret: the less clues you use, the more points you earn!",
       "url": "https://aaronrausch.github.io/come-to-light/",
       "image": "images/come-to-light.jpg",
       "show": true
