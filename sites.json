@@ -33,6 +33,14 @@
       "show": true
     },
     {
+      "title": "Come to Light",
+      "kind": "Game",
+      "description": "Mystery review. Each new clue lowers the points on offer.",
+      "url": "https://aaronrausch.github.io/come-to-light/",
+      "image": "images/come-to-light.jpg",
+      "show": true
+    },
+    {
       "title": "Volume Builder",
       "kind": "Tool",
       "description": "Build and display boxes from unit cubes.",
