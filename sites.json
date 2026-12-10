@@ -3,7 +3,7 @@
     {
       "title": "Showdown",
       "kind": "Game",
-      "description": "Whole-class review. Pick a heat level, then boards up.",
+      "description": "Whole-class review. Each student picks a heat level and solves.",
       "url": "https://aaronrausch.github.io/showdown/",
       "image": "images/showdown.jpg",
       "show": true
@@ -11,7 +11,7 @@
     {
       "title": "Climb the Ladder",
       "kind": "Game",
-      "description": "One question per rung, from Mild up to Spicy.",
+      "description": "One question per rung, increasing in difficulty each rung.",
       "url": "https://aaronrausch.github.io/climb-the-ladder/",
       "image": "images/climb-the-ladder.jpg",
       "show": true
@@ -19,7 +19,7 @@
     {
       "title": "Quiz Board",
       "kind": "Game",
-      "description": "Game-show review with categories and point values.",
+      "description": "Game-show style review, with categories and point values.",
       "url": "https://aaronrausch.github.io/quiz-board/",
       "image": "images/quiz-board.jpg",
       "show": true
@@ -35,7 +35,7 @@
     {
       "title": "Volume Builder",
       "kind": "Tool",
-      "description": "Build boxes from unit cubes, one layer at a time.",
+      "description": "Build and display boxes from unit cubes.",
       "url": "https://aaronrausch.github.io/volume-builder/",
       "image": "images/volume-builder.jpg",
       "show": true
@@ -43,7 +43,7 @@
     {
       "title": "Graph Builder",
       "kind": "Tool",
-      "description": "The coordinate grid, number patterns and line plots.",
+      "description": "Coordinate grid, number patterns, line plots.",
       "url": "https://aaronrausch.github.io/graph-builder/",
       "image": "images/graph-builder.jpg",
       "show": true
@@ -51,7 +51,7 @@
     {
       "title": "Classroom Timer",
       "kind": "Tool",
-      "description": "A big, quiet countdown for the projector.",
+      "description": "A big countdown timer for a classroom  projector.",
       "url": "https://aaronrausch.github.io/classroom-timer/",
       "image": "images/classroom-timer.jpg",
       "show": true
