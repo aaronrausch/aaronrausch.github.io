@@ -11,7 +11,7 @@
     {
       "title": "Climb the Ladder",
       "kind": "Game",
-      "description": "One question per rung, increasing in difficulty each rung.",
+      "description": "Questions that increase in difficulty each rung.",
       "url": "https://aaronrausch.github.io/climb-the-ladder/",
       "image": "images/climb-the-ladder.jpg",
       "show": true
