@@ -6,6 +6,7 @@
       "description": "Whole-class review. Each student picks a heat level and solves.",
       "url": "https://aaronrausch.github.io/showdown/",
       "image": "images/showdown.jpg",
+      "imageDark": "images/showdown-dark.jpg",
       "show": true
     },
     {
@@ -14,6 +15,7 @@
       "description": "One question per rung, increasing in difficulty each rung.",
       "url": "https://aaronrausch.github.io/climb-the-ladder/",
       "image": "images/climb-the-ladder.jpg",
+      "imageDark": "images/climb-the-ladder-dark.jpg",
       "show": true
     },
     {
@@ -54,6 +56,7 @@
       "description": "A big countdown timer for a classroom  projector.",
       "url": "https://aaronrausch.github.io/classroom-timer/",
       "image": "images/classroom-timer.jpg",
+      "imageDark": "images/classroom-timer-dark.jpg",
       "show": true
     }
   ]

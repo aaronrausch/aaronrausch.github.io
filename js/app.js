@@ -8,12 +8,14 @@
   var BRANCH = "main";
   var FILE = "sites.json";
   var KEY_NAME = "dashboard.key";
+  var THEME_NAME = "dashboard.theme";
   var API = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/" + FILE;
 
   var $ = function (id) { return document.getElementById(id); };
   var grid = $("grid");
   var statusEl = $("status");
   var manageBtn = $("manageBtn");
+  var themeBtn = $("themeBtn");
   var saveBtn = $("saveBtn");
   var saveLabel = $("saveLabel");
   var cancelBtn = $("cancelBtn");
@@ -60,14 +62,16 @@
     var list = raw && Array.isArray(raw.sites) ? raw.sites : [];
     return {
       sites: list.map(function (s) {
-        return {
+        var site = {
           title: String(s.title || ""),
           kind: String(s.kind || ""),
           description: String(s.description || ""),
           url: String(s.url || ""),
-          image: String(s.image || ""),
-          show: s.show !== false
+          image: String(s.image || "")
         };
+        if (s.imageDark) site.imageDark = String(s.imageDark); // photo for dark mode
+        site.show = s.show !== false;
+        return site;
       })
     };
   }
@@ -172,7 +176,9 @@
     }
     if (site.image) {
       var img = el("img");
-      img.src = site.image;
+      img.dataset.light = site.image;
+      img.dataset.dark = site.imageDark || site.image;
+      img.src = img.dataset[theme()];
       img.alt = "";
       img.loading = "lazy";
       img.decoding = "async";
@@ -283,6 +289,28 @@
     statusEl.classList.toggle("is-error", !!isError);
   }
 
+  /* ---------- Light and dark ---------- */
+
+  function theme() {
+    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  }
+
+  function setTheme(next) {
+    document.documentElement.setAttribute("data-theme", next);
+    var label = next === "dark" ? "Switch to light" : "Switch to dark";
+    themeBtn.title = label;
+    themeBtn.setAttribute("aria-label", label);
+    var imgs = grid.querySelectorAll("img[data-light]");
+    for (var i = 0; i < imgs.length; i++) {
+      var src = imgs[i].dataset[next];
+      if (imgs[i].getAttribute("src") !== src) imgs[i].src = src;
+    }
+  }
+
+  function savedTheme() {
+    try { return localStorage.getItem(THEME_NAME); } catch (e) { return null; }
+  }
+
   /* ---------- Manage mode ---------- */
 
   function startManaging() {
@@ -367,6 +395,17 @@
   }
 
   /* ---------- Wiring ---------- */
+
+  setTheme(theme());
+  themeBtn.addEventListener("click", function () {
+    var next = theme() === "dark" ? "light" : "dark";
+    try { localStorage.setItem(THEME_NAME, next); } catch (e) { /* lasts until the tab closes */ }
+    setTheme(next);
+  });
+  // Until a theme is picked here, follow the computer.
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function (event) {
+    if (!savedTheme()) setTheme(event.matches ? "dark" : "light");
+  });
 
   manageBtn.addEventListener("click", openManage);
   saveBtn.addEventListener("click", save);

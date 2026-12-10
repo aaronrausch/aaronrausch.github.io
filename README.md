@@ -39,6 +39,12 @@ Add an entry to `sites.json` and put its preview photo in `images/` (16:9, about
 
 `kind` is `Game` or `Tool`. Tiles appear in the order they are listed.
 
+If the tool has a dark theme, add a second photo for dark mode: `"imageDark": "images/showdown-dark.jpg"`.
+
+## Light and dark
+
+The dashboard follows the computer's light or dark setting. The sun or moon button at the top right switches it, and that browser remembers the choice.
+
 ## Files
 
 | File | What it is |
