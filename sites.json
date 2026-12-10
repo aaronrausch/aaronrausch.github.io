@@ -1,0 +1,60 @@
+{
+  "sites": [
+    {
+      "title": "Showdown",
+      "kind": "Game",
+      "description": "Whole-class review. Pick a heat level, then boards up.",
+      "url": "https://aaronrausch.github.io/showdown/",
+      "image": "images/showdown.jpg",
+      "show": true
+    },
+    {
+      "title": "Climb the Ladder",
+      "kind": "Game",
+      "description": "One question per rung, from Mild up to Spicy.",
+      "url": "https://aaronrausch.github.io/climb-the-ladder/",
+      "image": "images/climb-the-ladder.jpg",
+      "show": true
+    },
+    {
+      "title": "Quiz Board",
+      "kind": "Game",
+      "description": "Game-show review with categories and point values.",
+      "url": "https://aaronrausch.github.io/quiz-board/",
+      "image": "images/quiz-board.jpg",
+      "show": true
+    },
+    {
+      "title": "Treasure Hunt",
+      "kind": "Game",
+      "description": "Teams call out ordered pairs to dig for treasure.",
+      "url": "https://aaronrausch.github.io/treasure-hunt/",
+      "image": "images/treasure-hunt.jpg",
+      "show": true
+    },
+    {
+      "title": "Volume Builder",
+      "kind": "Tool",
+      "description": "Build boxes from unit cubes, one layer at a time.",
+      "url": "https://aaronrausch.github.io/volume-builder/",
+      "image": "images/volume-builder.jpg",
+      "show": true
+    },
+    {
+      "title": "Graph Builder",
+      "kind": "Tool",
+      "description": "The coordinate grid, number patterns and line plots.",
+      "url": "https://aaronrausch.github.io/graph-builder/",
+      "image": "images/graph-builder.jpg",
+      "show": true
+    },
+    {
+      "title": "Classroom Timer",
+      "kind": "Tool",
+      "description": "A big, quiet countdown for the projector.",
+      "url": "https://aaronrausch.github.io/classroom-timer/",
+      "image": "images/classroom-timer.jpg",
+      "show": true
+    }
+  ]
+}

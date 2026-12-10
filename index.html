@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard</title>
+  <meta name="description" content="Classroom tools and games.">
+  <link rel="preload" href="fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Dashboard</h1>
+    <div class="top-actions">
+      <span class="status" id="status" role="status"></span>
+      <button class="btn btn-icon btn-quiet" id="forgetBtn" type="button" title="Forget the key on this computer" aria-label="Forget the key on this computer" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3"/><path d="m16 7 3 3"/><path d="m3 3 18 18"/></svg>
+      </button>
+      <button class="btn btn-quiet" id="cancelBtn" type="button" hidden>Cancel</button>
+      <button class="btn btn-primary" id="saveBtn" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+        <span id="saveLabel">Done</span>
+      </button>
+      <button class="btn btn-icon btn-quiet" id="manageBtn" type="button" title="Manage tiles" aria-label="Manage tiles">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9"/><path d="M17 7h3"/><circle cx="15" cy="7" r="2"/><path d="M4 17h3"/><path d="M11 17h9"/><circle cx="9" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="grid" id="grid" aria-live="polite"></main>
+
+  <dialog class="sheet" id="keyDialog" aria-labelledby="keyTitle">
+    <form method="dialog" id="keyForm">
+      <h2 id="keyTitle">Connect to GitHub</h2>
+      <p>Paste a key once on this computer. After that, your checkboxes save for everyone.</p>
+      <ol class="steps">
+        <li><a class="btn" id="keyLink" target="_blank" rel="noopener">
+          Open GitHub&rsquo;s key page
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8"/><path d="M9 8h7v7"/></svg>
+        </a></li>
+        <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick <b id="repoName"></b>.</li>
+        <li>Press <b>Generate token</b>, copy it, and paste it here.</li>
+      </ol>
+      <input class="inp" id="keyInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub key">
+      <p class="error" id="keyError" role="alert" hidden></p>
+      <div class="sheet-actions">
+        <button class="btn btn-quiet" type="button" id="keyCancel">Cancel</button>
+        <button class="btn btn-primary" type="submit" id="keyConnect">Connect</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
