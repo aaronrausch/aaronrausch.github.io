@@ -14,7 +14,6 @@
       "description": "One question per rung, increasing in difficulty each rung.",
       "url": "https://aaronrausch.github.io/climb-the-ladder/",
       "image": "images/climb-the-ladder.jpg",
-      "imageDark": "images/climb-the-ladder-dark.jpg",
       "show": true
     },
     {
